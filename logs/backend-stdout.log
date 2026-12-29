@@ -1,0 +1,33 @@
+INFO:     127.0.0.1:50440 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /chat.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50524 - "GET /js/chat.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50523 - "GET /css/chat.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /css/base.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50523 - "GET /assets/fonts/Outfit-Bold.ttf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /assets/fonts/WorkSans-Bold.ttf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50524 - "GET /api/v1/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /assets/icons/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50527 - "POST /api/v1/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50527 - "POST /api/v1/conversations/1/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50527 - "GET /api/v1/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50572 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50572 - "GET /js/fonts.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50576 - "GET /css/layout.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50573 - "GET /css/components.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50578 - "GET /js/engine.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50577 - "GET /js/assets.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50579 - "GET /js/data.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50572 - "GET /css/base.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50576 - "GET /js/visuals.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50573 - "GET /js/commander.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50578 - "GET /js/commands.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50579 - "GET /js/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50577 - "GET /assets/icons/frame.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50579 - "GET /assets/fonts/WorkSans-Bold.ttf HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50578 - "GET /assets/fonts/Outfit-Bold.ttf HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50577 - "GET /assets/fonts/IBMPlexMono-Bold.ttf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50577 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50581 - "POST /api/v1/conversations/1/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50581 - "GET /api/v1/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53422 - "GET /api/v1/health HTTP/1.1" 200 OK
