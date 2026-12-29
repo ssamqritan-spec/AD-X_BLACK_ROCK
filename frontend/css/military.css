@@ -1,0 +1,9 @@
+/* Military type: stencil for titles, condensed steel-plate capitals for controls. All fonts are local. */
+@font-face{font-family:'VQ Stencil';src:url('../assets/fonts/VQStencil.ttf')}
+@font-face{font-family:'VQ Block';src:url('../assets/fonts/Anton-Regular.ttf');font-weight:100 900}
+@font-face{font-family:'VQ Field';src:url('../assets/fonts/LiberationSansNarrow-Regular.ttf');font-weight:100 500}
+@font-face{font-family:'VQ Field';src:url('../assets/fonts/LiberationSansNarrow-Bold.ttf');font-weight:600 900}
+:root{--display:'VQ Stencil',Impact,sans-serif;--block:'VQ Block',Impact,sans-serif;--body:'VQ Field','ADX Work',sans-serif}
+h1,h2,h3,.brand strong,.nameplate strong{font-family:var(--display)!important;font-weight:400!important;letter-spacing:.07em;text-transform:uppercase}
+.nav-item,.btn,.chips,.tag,.profile b,.brand small,.nameplate span,th,.kpi strong,.progress-row b,.delivery-sum b,.perf-values b,.poster b{font-family:var(--block);font-weight:400;letter-spacing:.06em;text-transform:uppercase}
+body{font-size:1rem}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08080a">
+<title>VQPULA Chat | AD-X</title>
+<link rel="icon" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/military.css"><link rel="stylesheet" href="css/chat.css"><link rel="stylesheet" href="css/warp.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<aside class="side">
+ <img class="crest" src="assets/images/cinema/crest.webp" alt="VQPULA crest">
+ <a class="back" href="index.html" data-warp="Moving to dashboard">◄ Dashboard</a>
+ <button id="new">+ New mission</button>
+ <input id="search" placeholder="Search chats" aria-label="Search chats">
+ <nav id="list" aria-label="Chat history"></nav>
+ <p class="owner"><small>Master</small>Lord Frank White I</p>
+</aside>
+<main>
+ <header>
+  <img class="avatar" src="assets/images/cinema/robot.webp" alt="">
+  <div class="who"><h1>Commander VQPULA</h1><small id="status">Checking Ollama…</small></div>
+  <button id="export">Export</button><button id="del">Delete</button>
+ </header>
+ <section id="log" aria-live="polite"></section>
+ <form id="form">
+  <button type="button" id="mic" title="Voice input" aria-label="Voice input" hidden>Mic</button>
+  <textarea id="input" rows="2" maxlength="8000" placeholder="Give your order, Lord Frank White…" aria-label="Message"></textarea>
+  <button type="button" id="stop" hidden>Stop</button>
+  <button id="send">Send ►</button>
+ </form>
+</main>
+<aside class="reactor" aria-label="Thinking reactor">
+ <h2>Neural reactor</h2>
+ <svg id="wheel" viewBox="-110 -110 220 220" role="img" aria-label="Thinking wheel"></svg>
+ <p id="phase">Standing by</p>
+ <p class="timer" id="timer">0.0 s</p>
+ <ol id="phases"></ol>
+ <img src="assets/images/cinema/eye.webp" alt="">
+</aside>
+<script src="assets/vendor/d3.min.js"></script>
+<script src="js/warp.js"></script>
+<script src="js/reactor.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>
